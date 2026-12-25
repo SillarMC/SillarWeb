@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-25",
+      "title": {
+        "en": "Bring your modpack",
+        "es": "Trae tu modpack"
+      },
+      "text": {
+        "en": "In version 1.16 you export it from CurseForge, choose the zip and Sillar builds the server. There is also a guide to start.",
+        "es": "En la versión 1.16 lo exportas de CurseForge, eliges el zip y Sillar arma el servidor. También hay una guía para empezar."
+      },
+      "link": {
+        "en": "https://github.com/SillarMC/SillarWeb/blob/main/NEWS.md",
+        "es": "https://github.com/SillarMC/SillarWeb/blob/main/NOVEDADES.md"
+      }
+    },
+    {
       "date": "2026-12-24",
       "title": {
         "en": "See what your friends are playing",

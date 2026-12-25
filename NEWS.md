@@ -6,6 +6,27 @@ What changes in each version and why, with the newest first. The first public ve
 
 **How to read the numbers.** In 1.10.2, the 10 grows when there are new features and the 2 when there are only fixes. New features are gathered and arrive together. A fix for something that stops you from playing does not wait.
 
+## 1.16 · December 25, 2026
+
+### New
+
+- **Bring your modpack.** Export it from CurseForge or Prism Launcher, choose the zip in **Import a server or modpack** and Sillar builds the server with the right version of Minecraft, loader and mods. It turns off the mods that only work in the game and does not touch your original modpack. With a zip from CurseForge, the mods have to be installed on that same PC, because the zip brings the list and not the files. If one is missing, it tells you before creating anything.
+- **A guide for your first server.** It points at where to click, from creating it to checking that your friends can join. Skip it whenever you want and find it at the end of **Help**.
+- **Summary of the session.** When you stop the server you see who played, for how long, how many times they died and what advancements they earned.
+- **The real face of each player.** It comes from their skin. To show it, Sillar asks Mojang about the name of the player. [What is asked and what is kept](https://sillar.sillar-cloud.workers.dev/privacy.html).
+- **Turns with friends shows the address of whoever has the server.** Before, you had to ask for it. Now it is there, ready to copy, and it travels encrypted.
+- **Restart from the panel**, next to **Stop**.
+
+### Changed
+
+- Each server without its own picture has a banner embroidered with its initials. Before, several looked too much alike.
+- The background of the servers follows the color of the theme.
+
+### Fixed
+
+- **Sillar Pro flickered.** When the text changed, the page moved and the drawing was created again. Now everything has its fixed place.
+- **Fix and start did not recognize some mods on Forge 1.20.1.** They are mods that only work in the game and that Forge reports in another way. Now it finds them and turns them off.
+
 ## 1.15 · December 24, 2026
 
 ### New

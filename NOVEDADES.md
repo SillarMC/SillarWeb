@@ -6,6 +6,27 @@ Qué cambia en cada versión y por qué, con lo más nuevo primero. La primera v
 
 **Cómo leer los números.** En 1.10.2, el 10 sube cuando hay funciones nuevas y el 2 cuando solo hay correcciones. Las funciones nuevas se juntan y llegan en una sola versión. La corrección de algo que no te deja jugar no espera.
 
+## 1.16 · 25 de diciembre de 2026
+
+### Nuevo
+
+- **Trae tu modpack.** Expórtalo de CurseForge o Prism Launcher, elige el zip en **Importar servidor o modpack** y Sillar arma el servidor con la versión de Minecraft, el cargador y los mods correctos. Desactiva los mods que solo sirven en el juego y no toca tu modpack original. Con un zip de CurseForge, los mods tienen que estar instalados en esa misma PC, porque el zip trae la lista y no los archivos. Si falta alguno, te avisa antes de crear nada.
+- **Una guía para tu primer servidor.** Señala dónde hacer clic, desde crearlo hasta comprobar que tus amigos pueden entrar. La saltas cuando quieras y la encuentras al final de **Ayuda**.
+- **Resumen de la partida.** Al detener el servidor ves quién jugó, cuánto tiempo, cuántas veces murió y qué logros consiguió.
+- **La cara real de cada jugador.** Sale de su skin. Para mostrarla, Sillar le pregunta a Mojang por el nombre del jugador. [Qué se consulta y qué se guarda](https://sillar.sillar-cloud.workers.dev/es/privacy.html).
+- **Relevo con amigos muestra la dirección de quien tiene el servidor.** Antes había que pedírsela. Ahora aparece lista para copiar, y viaja cifrada.
+- **Reiniciar desde el panel**, junto a **Detener**.
+
+### Cambios
+
+- Cada servidor sin imagen propia tiene un banner bordado con sus iniciales. Antes varios se parecían demasiado.
+- El fondo de los servidores sigue el color del tema.
+
+### Corregido
+
+- **Sillar Pro parpadeaba.** Al cambiar el texto, la página se movía y el dibujo se volvía a crear. Ahora todo tiene su lugar fijo.
+- **Reparar e iniciar no reconocía algunos mods en Forge 1.20.1.** Son mods que solo sirven en el juego y que Forge reporta de otra manera. Ahora los encuentra y los desactiva.
+
 ## 1.15 · 24 de diciembre de 2026
 
 ### Nuevo
