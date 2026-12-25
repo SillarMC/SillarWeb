@@ -1,0 +1,95 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-24",
+      "title": {
+        "en": "See what your friends are playing",
+        "es": "Mira qué juegan tus amigos"
+      },
+      "text": {
+        "en": "In version 1.15 you can sign in with Discord, add your friends and see which server they have on.",
+        "es": "En la versión 1.15 puedes entrar con Discord, agregar a tus amigos y ver qué servidor tienen encendido."
+      },
+      "link": {
+        "en": "https://github.com/SillarMC/SillarWeb/blob/main/NEWS.md",
+        "es": "https://github.com/SillarMC/SillarWeb/blob/main/NOVEDADES.md"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": {
+        "en": "It turns off when nobody is there",
+        "es": "Se apaga cuando no hay nadie"
+      },
+      "text": {
+        "en": "In version 1.14, your server can turn itself off and tell your friends that it is off.",
+        "es": "En la versión 1.14, tu servidor puede apagarse solo y avisar a tus amigos que está apagado."
+      },
+      "link": {
+        "en": "https://github.com/SillarMC/SillarWeb/blob/main/NEWS.md",
+        "es": "https://github.com/SillarMC/SillarWeb/blob/main/NOVEDADES.md"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": {
+        "en": "Can your friends join?",
+        "es": "¿Tus amigos pueden entrar?"
+      },
+      "text": {
+        "en": "In version 1.13, Sillar checks it from the internet, and Help has a place to report a problem.",
+        "es": "En la versión 1.13, Sillar lo comprueba desde internet, y en Ayuda puedes reportar un problema."
+      },
+      "link": {
+        "en": "https://github.com/SillarMC/SillarWeb/blob/main/NEWS.md",
+        "es": "https://github.com/SillarMC/SillarWeb/blob/main/NOVEDADES.md"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": {
+        "en": "Sillar has a new face",
+        "es": "Sillar tiene una cara nueva"
+      },
+      "text": {
+        "en": "In version 1.12 each server is a place made of blocks, which lights up with it and shows who is playing.",
+        "es": "En la versión 1.12, cada servidor es un lugar hecho de bloques, que se enciende con él y muestra a quienes juegan."
+      },
+      "link": {
+        "en": "https://github.com/SillarMC/SillarWeb/blob/main/NEWS.md",
+        "es": "https://github.com/SillarMC/SillarWeb/blob/main/NOVEDADES.md"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": {
+        "en": "Sillar 1.11 is ready",
+        "es": "Sillar 1.11 está lista"
+      },
+      "text": {
+        "en": "The server sleeps when nobody plays, friends join from their phones and the world has a live map.",
+        "es": "El servidor duerme cuando no hay nadie, tus amigos entran desde el celular y el mundo tiene un mapa en vivo."
+      },
+      "link": {
+        "en": "https://github.com/SillarMC/SillarWeb/blob/main/NEWS.md",
+        "es": "https://github.com/SillarMC/SillarWeb/blob/main/NOVEDADES.md"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": {
+        "en": "Sillar has a web page",
+        "es": "Sillar ya tiene página web"
+      },
+      "text": {
+        "en": "It has pictures, the six themes and a server that you can try without installing anything.",
+        "es": "Tiene fotos, los seis temas y un servidor que puedes probar sin instalar nada."
+      },
+      "link": {
+        "en": "https://sillar.sillar-cloud.workers.dev/",
+        "es": "https://sillar.sillar-cloud.workers.dev/es/"
+      }
+    }
+  ],
+  "support": "https://sillar.sillar-cloud.workers.dev/#support"
+}
